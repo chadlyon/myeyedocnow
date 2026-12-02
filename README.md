@@ -1,20 +1,55 @@
-# myeyedocnow.com
-Personal website of Dr Dianna Cho OD
+# The Dry Eye Doctor
 
-Author: Chad Lyon (chad.lyon@gmail.com)
+A Next.js website for Dr. Dianna Cho, OD, focused on personalized dry eye care
+for Wayne, Pennsylvania and the Main Line. The site is configured for
+`myeyedocnow.com`.
 
-## Credits
-### Based on
-Miniport by HTML5 UP
+## Run locally
 
-html5up.net | @ajlkn
+Install Node.js 22 or later, then:
 
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+```sh
+npm install
+npm run dev
+```
 
-### Icons
-Font Awesome (fontawesome.io)
+Open [http://localhost:3000](http://localhost:3000).
 
-### Other
-jQuery (jquery.com)
+## Contact form email
+
+The contact form sends a plain-text inquiry through the Resend API. Configure
+these environment variables for local development and production:
+
+```text
+RESEND_API_KEY=your_resend_api_key
+CONTACT_EMAIL=the-inbox-that-receives-inquiries@example.com
+CONTACT_FROM=The Dry Eye Doctor <inquiries@your-verified-domain.com>
+```
+
+Verify the sender domain with Resend before using the form. Without all three
+values the API returns a service-unavailable response, and the page offers
+Dr. Cho's direct email address as an alternative. The form only requests
+contact details; it does not request health information.
+
+## Run with Docker
+
+Build the image from the repository root:
+
+```sh
+docker build -t the-dry-eye-doctor .
+```
+
+Run the site, passing the email settings if you want the contact form enabled:
+
+```sh
+docker run --rm -p 3000:3000 \
+  -e RESEND_API_KEY=your_resend_api_key \
+  -e CONTACT_EMAIL=the-inbox-that-receives-inquiries@example.com \
+  -e "CONTACT_FROM=The Dry Eye Doctor <inquiries@your-verified-domain.com>" \
+  the-dry-eye-doctor
+```
+
+Then open [http://localhost:3000](http://localhost:3000). The container uses
+Next.js standalone output and runs as the unprivileged `node` user.
 
 Responsive Tools (github.com/ajlkn/responsive-tools)
