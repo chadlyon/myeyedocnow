@@ -38,6 +38,13 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://myeyedocnow.com",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
+    description:
+      "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
+    images: ["/opengraph-image"],
+  },
 };
 
 export default function RootLayout({

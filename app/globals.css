@@ -256,71 +256,112 @@ h2 em {
   font-style: italic;
 }
 
-.hero-portrait {
+.hero-visual {
   position: relative;
   width: 100%;
   max-width: 485px;
   justify-self: end;
+  margin: 0;
 }
 
-.portrait-frame {
+.hero-visual-art {
   position: relative;
+  display: grid;
   overflow: hidden;
   width: 100%;
   aspect-ratio: 0.84;
-  background: var(--sage);
+  place-items: center;
+  border-radius: 48% 48% 4px 4px;
+  background: radial-gradient(
+    circle at 50% 44%,
+    var(--paper) 0 27%,
+    #e8f2f0 27% 62%,
+    #d2e6e2 62% 100%
+  );
 }
 
-.portrait-image,
-.doctor-image {
-  object-fit: cover;
-  object-position: center 27%;
-}
-
-.portrait-caption {
+.hero-visual-art::before {
   position: absolute;
-  right: -25px;
-  bottom: 38px;
+  width: 78%;
+  aspect-ratio: 1;
+  border: 1px solid #1b3b3a24;
+  border-radius: 50%;
+  content: "";
+}
+
+.hero-eye-illustration {
+  position: relative;
+  z-index: 1;
+  width: 70%;
+  height: auto;
+}
+
+.hero-visual-chip {
+  position: absolute;
+  z-index: 2;
   display: flex;
-  min-width: 245px;
   align-items: center;
-  gap: 13px;
-  padding: 15px 20px;
+  gap: 12px;
+  max-width: 78%;
+  padding: 14px 16px;
   background: var(--paper);
   box-shadow: 0 10px 40px #1d393510;
 }
 
-.caption-sparkle {
-  color: var(--rust);
-  font-size: 22px;
+.hero-visual-chip-top {
+  top: 16%;
+  right: 0;
 }
 
-.portrait-caption > span:last-child {
+.hero-visual-chip-bottom {
+  bottom: 15%;
+  left: 0;
+}
+
+.hero-visual-chip-dot {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--rust);
+}
+
+.hero-visual-chip > span:last-child {
   display: grid;
-  gap: 5px;
+  gap: 4px;
 }
 
-.portrait-caption strong {
+.hero-visual-chip strong {
   font-family: var(--serif);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
 }
 
-.portrait-caption small {
+.hero-visual-chip small {
   color: var(--muted);
-  font-size: 9px;
-}
-
-.portrait-side-note {
-  position: absolute;
-  top: 45px;
-  right: -47px;
-  color: var(--muted);
-  font-family: var(--serif);
-  font-size: 10px;
+  font-size: 8px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  writing-mode: vertical-rl;
+}
+
+.hero-visual-caption {
+  display: grid;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.hero-visual-caption span {
+  color: var(--rust);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-visual-caption strong {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 500;
 }
 
 .hero-location {
@@ -607,6 +648,7 @@ h2 em {
 }
 
 .doctor-image {
+  object-fit: cover;
   object-position: center 25%;
 }
 
@@ -1161,15 +1203,6 @@ h2 em {
     font-size: clamp(55px, 8vw, 76px);
   }
 
-  .portrait-caption {
-    right: -10px;
-    min-width: 215px;
-  }
-
-  .portrait-side-note {
-    right: -24px;
-  }
-
   .hero-location {
     left: 0;
   }
@@ -1306,23 +1339,31 @@ h2 em {
     margin-top: 28px;
   }
 
-  .hero-portrait {
+  .hero-visual {
     width: calc(100% - 13px);
     justify-self: start;
   }
 
-  .portrait-frame {
-    aspect-ratio: 320 / 56;
+  .hero-visual-art {
+    aspect-ratio: 0.95;
   }
 
-  .portrait-image {
-    object-fit: contain;
-    object-position: center;
+  .hero-visual-chip {
+    gap: 9px;
+    max-width: 82%;
+    padding: 11px 12px;
   }
 
-  .portrait-caption,
-  .portrait-side-note {
-    display: none;
+  .hero-visual-chip strong {
+    font-size: 12px;
+  }
+
+  .hero-visual-chip small {
+    font-size: 7px;
+  }
+
+  .hero-visual-caption strong {
+    font-size: 15px;
   }
 
   .hero-location {

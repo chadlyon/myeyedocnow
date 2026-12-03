@@ -1,6 +1,7 @@
 import Image from "next/image";
 import DoctorClinicImage from "@/app/components/doctor-clinic-image";
 import Faq from "@/app/components/faq";
+import HeroCareVisual from "@/app/components/hero-care-visual";
 import InquiryForm from "@/app/components/inquiry-form";
 
 const reviews = [
@@ -86,35 +87,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-portrait">
-            <div className="portrait-frame">
-              <picture>
-                <source
-                  media="(max-width: 680px)"
-                  srcSet="/logo.svg"
-                  type="image/svg+xml"
-                />
-                <Image
-                  src="/images/picProfile.jpg"
-                  alt=""
-                  fill
-                  loading="eager"
-                  sizes="(max-width: 760px) 90vw, 46vw"
-                  className="portrait-image"
-                />
-              </picture>
-            </div>
-            <div className="portrait-caption">
-              <span className="caption-sparkle" aria-hidden="true">
-                ✳
-              </span>
-              <span>
-                <strong>Dr. Dianna Cho</strong>
-                <small>Optometrist · Dry eye specialist</small>
-              </span>
-            </div>
-            <p className="portrait-side-note">A clearer path to comfort</p>
-          </div>
+          <HeroCareVisual />
           <div className="hero-location">
             <span className="location-pin" aria-hidden="true">
               ◉
