@@ -47,7 +47,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         error:
-          "The contact form isn't available yet. Please email Dr. Cho directly at diannacho@gmail.com.",
+          "The contact form isn't available yet. Please email Dr. Cho directly at drcho@myeyedocnow.com.",
       },
       { status: 503 },
     );

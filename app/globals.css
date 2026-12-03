@@ -1,15 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap");
 
 :root {
-  --ink: #1d3935;
-  --ink-soft: #435b56;
-  --muted: #74817b;
-  --cream: #f7f5ef;
+  --ink: #1b3b3a;
+  --ink-soft: #3e5956;
+  --muted: #6e807c;
+  --cream: #f4f8f7;
   --paper: #fcfbf8;
-  --sage: #dce8df;
-  --sage-dark: #b7cfc0;
-  --rust: #c77b5d;
-  --line: #dedfd7;
+  --sage: #ebf4f3;
+  --sage-dark: #c2d9d6;
+  --rust: #2f706b;
+  --line: #d9e5e3;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -68,39 +68,10 @@ select {
   text-decoration: none;
 }
 
-.wordmark-mark {
-  display: grid;
-  width: 40px;
-  height: 40px;
-  place-items: center;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  font-family: var(--serif);
-  font-size: 25px;
-  font-style: italic;
-  line-height: 1;
-}
-
-.wordmark > span:last-child {
-  display: grid;
-  gap: 1px;
-}
-
-.wordmark strong,
-.wordmark small {
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  line-height: 1.15;
-  text-transform: uppercase;
-}
-
-.wordmark strong {
-  font-weight: 700;
-}
-
-.wordmark small {
-  font-size: 10px;
-  letter-spacing: 0.28em;
+.wordmark-logo {
+  display: block;
+  width: 280px;
+  height: auto;
 }
 
 .main-nav {
@@ -476,6 +447,141 @@ h2 em {
   line-height: 1.8;
 }
 
+.symptoms-section {
+  background: var(--cream);
+}
+
+.symptoms-section .section-heading {
+  margin-bottom: 48px;
+}
+
+.symptoms-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 18px;
+}
+
+.symptoms-card {
+  padding: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.symptoms-card-accent {
+  background: #f2f5ef;
+}
+
+.symptoms-card .eyebrow {
+  margin-bottom: 13px;
+  color: var(--rust);
+  font-size: 9px;
+}
+
+.symptoms-card h3 {
+  margin-bottom: 22px;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.5vw, 31px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.symptom-list,
+.care-options ul {
+  display: grid;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.symptom-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.symptom-list li::before {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  place-items: center;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--ink);
+  content: "✓";
+  font-size: 10px;
+}
+
+.symptoms-note {
+  margin: 23px 0 0;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.75;
+}
+
+.symptoms-card-intro {
+  margin: -7px 0 24px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.care-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 23px;
+}
+
+.care-options h4 {
+  margin: 0 0 13px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.care-options ul {
+  gap: 10px;
+}
+
+.care-options li {
+  position: relative;
+  padding-left: 13px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.care-options li::before {
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--rust);
+  content: "";
+}
+
+.treatment-disclaimer {
+  margin: 22px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 9px;
+  line-height: 1.7;
+}
+
 .doctor-section {
   overflow: hidden;
   background: var(--cream);
@@ -502,6 +608,34 @@ h2 em {
 
 .doctor-image {
   object-position: center 25%;
+}
+
+.doctor-image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: linear-gradient(145deg, #dce8df, #f2f5ef 52%, #d7e3da);
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+  text-align: center;
+}
+
+.clinic-placeholder-mark {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 1px solid var(--sage-dark);
+  border-radius: 50%;
+  color: var(--rust);
+  font-size: 25px;
+  font-style: normal;
 }
 
 .doctor-image-label {
@@ -563,6 +697,126 @@ h2 em {
   width: 36px;
   height: 1px;
   background: var(--rust);
+}
+
+.faq-section {
+  background: var(--paper);
+}
+
+.faq-shell {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  align-items: start;
+  gap: 8%;
+}
+
+.faq-heading {
+  max-width: 390px;
+}
+
+.faq-heading .eyebrow {
+  justify-content: flex-start;
+  margin-bottom: 17px;
+}
+
+.faq-heading h2 {
+  margin-bottom: 18px;
+  font-size: clamp(38px, 4vw, 49px);
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+}
+
+.faq-heading > p:last-child {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-question-heading {
+  margin: 0;
+  font: inherit;
+}
+
+.faq-question {
+  display: flex;
+  width: 100%;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.faq-question:focus-visible {
+  outline: 2px solid var(--rust);
+  outline-offset: 3px;
+}
+
+.faq-indicator {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  border: 1px solid var(--sage-dark);
+  border-radius: 50%;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1;
+  transition:
+    transform 240ms ease,
+    background 180ms ease,
+    color 180ms ease;
+}
+
+.faq-question[aria-expanded="true"] .faq-indicator {
+  transform: rotate(45deg);
+  background: var(--ink);
+  color: white;
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 260ms ease,
+    opacity 180ms ease;
+}
+
+.faq-answer.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faq-answer-inner {
+  overflow: hidden;
+}
+
+.faq-answer p {
+  margin: 0;
+  padding: 0 44px 20px 2px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
 }
 
 .stories-heading {
@@ -694,8 +948,26 @@ h2 em {
   text-underline-offset: 4px;
 }
 
+.contact-phone {
+  display: table;
+  margin-top: 12px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  text-decoration-color: var(--rust);
+  text-underline-offset: 4px;
+}
+
+.contact-address {
+  margin-top: 14px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.8;
+}
+
 .contact-area {
-  margin-top: 45px;
+  margin-top: 22px;
   color: var(--muted) !important;
   font-size: 10px !important;
 }
@@ -774,6 +1046,14 @@ h2 em {
   line-height: 1.6;
 }
 
+.form-reassurance {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
 .form-submit {
   width: 100%;
   justify-content: space-between;
@@ -801,8 +1081,8 @@ h2 em {
 }
 
 .site-footer {
-  background: var(--ink);
-  color: white;
+  background: var(--sage);
+  color: var(--ink);
 }
 
 .footer-inner {
@@ -815,29 +1095,38 @@ h2 em {
   padding-bottom: 24px;
 }
 
-.footer-wordmark .wordmark-mark {
-  border-color: #ffffff99;
-}
-
 .footer-inner > p {
   margin: 0;
-  color: #ffffffa8;
+  color: var(--ink-soft);
   font-family: var(--serif);
   font-size: 12px;
   font-style: italic;
 }
 
-.footer-inner > a:not(.wordmark) {
-  color: white;
+.footer-contact {
+  display: grid;
+  gap: 6px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.footer-contact a {
+  color: var(--ink);
   font-size: 10px;
   text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: var(--rust);
 }
 
 .copyright {
   grid-column: 1 / -1;
   padding-top: 14px;
-  border-top: 1px solid #ffffff26;
-  color: #ffffff80;
+  border-top: 1px solid #1b3b3a26;
+  color: #1b3b3a80;
   font-size: 9px;
 }
 
@@ -849,6 +1138,10 @@ h2 em {
   .site-header {
     min-height: 80px;
     padding-inline: 28px;
+  }
+
+  .wordmark-logo {
+    width: 200px;
   }
 
   .main-nav {
@@ -885,8 +1178,31 @@ h2 em {
     padding: 25px 20px;
   }
 
+  .symptoms-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .symptoms-card {
+    padding: 24px 20px;
+  }
+
+  .care-options {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
   .doctor-layout {
     gap: 7%;
+  }
+
+  .faq-shell {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 6%;
+  }
+
+  .faq-heading h2 {
+    font-size: 38px;
   }
 
   .contact-layout {
@@ -900,32 +1216,47 @@ h2 em {
   }
 
   .site-header {
-    min-height: 72px;
-    padding-inline: 20px;
+    display: grid;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 12px;
+    padding: 14px 20px;
   }
 
-  .wordmark-mark {
-    width: 36px;
-    height: 36px;
+  .wordmark {
+    grid-column: 1 / -1;
   }
 
-  .wordmark strong {
-    font-size: 10px;
-  }
-
-  .wordmark small {
-    font-size: 9px;
+  .wordmark-logo {
+    width: 220px;
   }
 
   .main-nav {
+    grid-column: 1;
+    grid-row: 2;
+    display: flex;
+    gap: 0;
+    justify-self: start;
+    margin: 0;
+  }
+
+  .header-cta {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+  }
+
+  .main-nav a:not([href="#faq"]) {
     display: none;
   }
 
   .header-cta {
     min-height: 38px;
-    gap: 9px;
-    padding-inline: 12px;
-    font-size: 10px;
+    max-width: 154px;
+    gap: 6px;
+    padding: 6px 9px;
+    font-size: 9px;
+    line-height: 1.25;
   }
 
   .hero {
@@ -1053,6 +1384,32 @@ h2 em {
     max-width: 400px;
   }
 
+  .symptoms-section .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .symptoms-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .symptoms-card {
+    padding: 24px;
+  }
+
+  .symptoms-card h3 {
+    font-size: 25px;
+  }
+
+  .symptom-list {
+    gap: 11px;
+  }
+
+  .care-options {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
   .doctor-layout {
     min-height: 0;
     grid-template-columns: 1fr;
@@ -1077,6 +1434,25 @@ h2 em {
 
   .doctor-copy > p:not(.eyebrow) {
     font-size: 12px;
+  }
+
+  .faq-shell {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .faq-heading h2 {
+    font-size: 42px;
+  }
+
+  .faq-question {
+    min-height: 64px;
+    gap: 12px;
+    font-size: 15px;
+  }
+
+  .faq-answer p {
+    padding-right: 36px;
   }
 
   .stories-heading {
@@ -1143,13 +1519,13 @@ h2 em {
     grid-row: 2;
   }
 
-  .footer-inner > a:not(.wordmark) {
-    grid-column: 2;
-    grid-row: 1;
+  .footer-contact {
+    grid-column: 1 / -1;
+    grid-row: 3;
   }
 
   .copyright {
-    grid-row: 3;
+    grid-row: 4;
   }
 }
 

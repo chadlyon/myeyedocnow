@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56" fill="none" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">The Dry Eye Doctor</title>
+  
+  <!-- Icon Mark: Stylized Eye + Soothing Droplet Iris -->
+  <g transform="translate(4, 4)">
+    <!-- Soft circular backdrop -->
+    <circle cx="24" cy="24" r="24" fill="#EBF4F3" />
+    
+    <!-- Upper & Lower Eyelid Contours -->
+    <path d="M7 24C11.5 16.5 17.5 13 24 13C30.5 13 36.5 16.5 41 24C36.5 31.5 30.5 35 24 35C17.5 35 11.5 31.5 7 24Z" 
+          stroke="#1B3B3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF" />
+    
+    <!-- Moisture Droplet Iris -->
+    <path d="M24 17.5C24 17.5 19.5 22.8 19.5 25.8C19.5 28.3 21.5 30.3 24 30.3C26.5 30.3 28.5 28.3 28.5 25.8C28.5 22.8 24 17.5 24 17.5Z" 
+          fill="#3D8B85" />
+    
+    <!-- Subtle Light Catch / Sparkle -->
+    <circle cx="22.4" cy="24.5" r="1.2" fill="#FFFFFF" />
+  </g>
+
+  <!-- Typography Lockup -->
+  <text x="64" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.14em" fill="#3D8B85">
+    THE
+  </text>
+  <text x="63" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" letter-spacing="-0.01em" fill="#1B3B3A">
+    Dry Eye Doctor
+  </text>
+</svg>

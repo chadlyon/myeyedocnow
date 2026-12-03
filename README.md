@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3001](http://localhost:3001).
 
 ## Contact form email
 
@@ -42,14 +42,14 @@ docker build -t the-dry-eye-doctor .
 Run the site, passing the email settings if you want the contact form enabled:
 
 ```sh
-docker run --rm -p 3000:3000 \
+docker run --rm -p 3001:3001 \
   -e RESEND_API_KEY=your_resend_api_key \
   -e CONTACT_EMAIL=the-inbox-that-receives-inquiries@example.com \
   -e "CONTACT_FROM=The Dry Eye Doctor <inquiries@your-verified-domain.com>" \
   the-dry-eye-doctor
 ```
 
-Then open [http://localhost:3000](http://localhost:3000). The container uses
+Then open [http://localhost:3001](http://localhost:3001). The container uses
 Next.js standalone output and runs as the unprivileged `node` user.
 
 Responsive Tools (github.com/ajlkn/responsive-tools)

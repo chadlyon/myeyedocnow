@@ -1,22 +1,40 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const practiceStructuredData = {
+  "@context": "https://schema.org",
+  "@type": ["MedicalBusiness", "Optician"],
+  name: "Dr. Dianna Cho, OD",
+  medicalSpecialty: "Optometry",
+  knowsAbout: ["Dry eye", "Ocular surface disease"],
+  telephone: "+14044353452",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "85 Old Eagle School Rd Ste 203",
+    addressLocality: "Wayne",
+    addressRegion: "PA",
+    postalCode: "19087",
+    addressCountry: "US",
+  },
+  url: "https://myeyedocnow.com",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://myeyedocnow.com"),
-  title: "The Dry Eye Doctor | Dr. Dianna Cho, OD",
+  title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
   description:
-    "Thoughtful, personalized dry eye care for Wayne, Pennsylvania and the Main Line, with Dr. Dianna Cho, OD.",
+    "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
   applicationName: "The Dry Eye Doctor",
   alternates: {
     canonical: "/",
   },
   icons: {
-    icon: "/icon.svg",
+    icon: "/favicon.svg",
   },
   openGraph: {
-    title: "The Dry Eye Doctor | Dr. Dianna Cho, OD",
+    title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
     description:
-      "A more personal approach to dry eye care in Wayne and the Main Line.",
+      "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
     type: "website",
     url: "https://myeyedocnow.com",
   },
@@ -29,6 +47,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(practiceStructuredData).replace(
+              /</g,
+              "\\u003c",
+            ),
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );

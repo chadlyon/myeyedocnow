@@ -52,7 +52,7 @@ export default function InquiryForm() {
       setStatus({
         kind: "error",
         message:
-          "We couldn't connect. Please email Dr. Cho directly at diannacho@gmail.com.",
+          "We couldn't connect. Please email Dr. Cho directly at drcho@myeyedocnow.com.",
       });
     } finally {
       setIsSubmitting(false);
@@ -109,9 +109,13 @@ export default function InquiryForm() {
         Please don&apos;t include personal health information in this form.
       </p>
       <button className="button button-dark form-submit" disabled={isSubmitting}>
-        {isSubmitting ? "Sending…" : "Request a conversation"}
+        {isSubmitting ? "Sending…" : "Request Consultation"}
         <span aria-hidden="true">↗</span>
       </button>
+      <p className="form-reassurance">
+        Our team will reach out within 1 business day to confirm your
+        appointment.
+      </p>
       <p
         className={`form-status${status ? ` form-status-${status.kind}` : ""}`}
         aria-live="polite"
