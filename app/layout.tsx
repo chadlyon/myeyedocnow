@@ -1,29 +1,72 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = "https://myeyedocnow.com";
+const socialImageUrl = `${siteUrl}/og-preview.png`;
+const pageTitle = "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA";
+const pageDescription =
+  "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.";
+
 const practiceStructuredData = {
   "@context": "https://schema.org",
-  "@type": ["MedicalBusiness", "Optician"],
-  name: "Dr. Dianna Cho, OD",
-  medicalSpecialty: "Optometry",
-  knowsAbout: ["Dry eye", "Ocular surface disease"],
-  telephone: "+14044353452",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "85 Old Eagle School Rd Ste 203",
-    addressLocality: "Wayne",
-    addressRegion: "PA",
-    postalCode: "19087",
-    addressCountry: "US",
-  },
-  url: "https://myeyedocnow.com",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      url: siteUrl,
+      name: "The Dry Eye Doctor",
+      publisher: { "@id": `${siteUrl}/#practice` },
+      image: { "@id": `${siteUrl}/#primaryimage` },
+    },
+    {
+      "@type": ["MedicalBusiness", "Optician"],
+      "@id": `${siteUrl}/#practice`,
+      name: "The Dry Eye Doctor",
+      alternateName: "Dr. Dianna Cho, OD",
+      url: siteUrl,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${siteUrl}/#logo`,
+        url: `${siteUrl}/logo.svg`,
+        contentUrl: `${siteUrl}/logo.svg`,
+      },
+      image: { "@id": `${siteUrl}/#primaryimage` },
+      medicalSpecialty: "Optometry",
+      knowsAbout: ["Dry eye", "Ocular surface disease"],
+      telephone: "+14044353452",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "85 Old Eagle School Rd Ste 203",
+        addressLocality: "Wayne",
+        addressRegion: "PA",
+        postalCode: "19087",
+        addressCountry: "US",
+      },
+      employee: { "@id": `${siteUrl}/#dr-dianna-cho` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}/#dr-dianna-cho`,
+      name: "Dr. Dianna Cho, OD",
+      jobTitle: "Optometrist",
+      worksFor: { "@id": `${siteUrl}/#practice` },
+    },
+    {
+      "@type": "ImageObject",
+      "@id": `${siteUrl}/#primaryimage`,
+      url: socialImageUrl,
+      contentUrl: socialImageUrl,
+      width: 1200,
+      height: 630,
+      caption: "The Dry Eye Doctor social preview",
+    },
+  ],
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myeyedocnow.com"),
-  title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
-  description:
-    "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
+  metadataBase: new URL(siteUrl),
+  title: pageTitle,
+  description: pageDescription,
   applicationName: "The Dry Eye Doctor",
   alternates: {
     canonical: "/",
@@ -32,18 +75,25 @@ export const metadata: Metadata = {
     icon: "/favicon.svg",
   },
   openGraph: {
-    title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
-    description:
-      "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
+    title: pageTitle,
+    description: pageDescription,
     type: "website",
-    url: "https://myeyedocnow.com",
+    url: siteUrl,
+    siteName: "The Dry Eye Doctor",
+    images: [
+      {
+        url: socialImageUrl,
+        width: 1200,
+        height: 630,
+        alt: "The Dry Eye Doctor social preview",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA",
-    description:
-      "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.",
-    images: ["/opengraph-image"],
+    title: pageTitle,
+    description: pageDescription,
+    images: [socialImageUrl],
   },
 };
 

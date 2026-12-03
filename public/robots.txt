@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myeyedocnow.com/sitemap.xml
