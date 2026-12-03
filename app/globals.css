@@ -1312,17 +1312,17 @@ h2 em {
   }
 
   .portrait-frame {
-    aspect-ratio: 0.93;
+    aspect-ratio: 320 / 56;
   }
 
-  .portrait-caption {
-    right: -13px;
-    bottom: 23px;
+  .portrait-image {
+    object-fit: contain;
+    object-position: center;
   }
 
+  .portrait-caption,
   .portrait-side-note {
-    top: 19px;
-    right: -18px;
+    display: none;
   }
 
   .hero-location {

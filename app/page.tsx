@@ -88,14 +88,21 @@ export default function Home() {
 
           <div className="hero-portrait">
             <div className="portrait-frame">
-              <Image
-                src="/images/picProfile.jpg"
-                alt="Dr. Dianna Cho, optometrist"
-                fill
-                priority
-                sizes="(max-width: 760px) 90vw, 46vw"
-                className="portrait-image"
-              />
+              <picture>
+                <source
+                  media="(max-width: 680px)"
+                  srcSet="/logo.svg"
+                  type="image/svg+xml"
+                />
+                <Image
+                  src="/images/picProfile.jpg"
+                  alt=""
+                  fill
+                  loading="eager"
+                  sizes="(max-width: 760px) 90vw, 46vw"
+                  className="portrait-image"
+                />
+              </picture>
             </div>
             <div className="portrait-caption">
               <span className="caption-sparkle" aria-hidden="true">
