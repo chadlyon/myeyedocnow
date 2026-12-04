@@ -18,9 +18,10 @@ Open [http://localhost:3001](http://localhost:3001).
 ## Social preview image
 
 The Open Graph and Twitter image defaults to `https://myeyedocnow.com/og-preview.png`.
-For a preview deployment, set `SOCIAL_PREVIEW_ORIGIN` at build time to its
-public origin (for example, `https://preview.myeyedocnow.com`) so social
-inspectors fetch that deployment's image.
+`SOCIAL_PREVIEW_ORIGIN` is read at request time. For a preview container, pass
+its public origin (for example, `-e SOCIAL_PREVIEW_ORIGIN=https://preview.myeyedocnow.com`
+to `docker run`) so social inspectors fetch that deployment's image. No image
+rebuild is needed; omit the variable in production to use the default domain.
 
 ## Contact form email
 
