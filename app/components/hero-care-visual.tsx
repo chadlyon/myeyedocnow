@@ -27,9 +27,7 @@ export default function HeroCareVisual() {
           <span>
             <small>Look for the why</small>
             <strong>
-              Tear film &amp; eyelid
-              <br />
-              health
+              Tear film &amp; eyelid health
             </strong>
           </span>
         </div>
