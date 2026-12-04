@@ -310,7 +310,7 @@ h2 em {
 
 .hero-visual-chip-top {
   top: 16%;
-  right: 0;
+  right: 4%;
 }
 
 .hero-visual-chip-bottom {
@@ -328,7 +328,9 @@ h2 em {
 
 .hero-visual-chip > span:last-child {
   display: grid;
+  min-width: 0;
   gap: 4px;
+  overflow-wrap: anywhere;
 }
 
 .hero-visual-chip strong {

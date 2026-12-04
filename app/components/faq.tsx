@@ -4,9 +4,9 @@ import { useState } from "react";
 
 const questions = [
   {
-    question: "What happens during a dry eye evaluation?",
+    question: "What happens during a Dry Eye Disease evaluation?",
     answer:
-      "Dr. Cho takes time for a comprehensive assessment of your tear quality, eyelid health, and everyday factors that may affect your eyes. Together, you can use what she learns to build a care plan tailored to you.",
+      "Dr. Cho takes time to hear about your symptoms, review relevant health and lifestyle factors, and assess your tear film, eyelid margins, and eye surface. TFOS DEWS III emphasizes pairing symptoms with objective findings; together, these help identify contributing factors and guide a personalized plan.",
   },
   {
     question: "Do you accept vision or medical insurance?",
@@ -14,14 +14,15 @@ const questions = [
       "Insurance details are being confirmed. Please contact the office before your visit to ask about your plan and available payment options.",
   },
   {
-    question: "How is a dry eye specialist different from a routine eye exam?",
+    question:
+      "How is a Dry Eye Disease specialist different from a routine eye exam?",
     answer:
-      "A routine eye exam often focuses on your vision and glasses or contact lens prescription. A dedicated dry eye consultation takes a closer look at possible causes of discomfort, including inflammation and tear film instability.",
+      "A routine eye exam often focuses on your vision and glasses or contact lens prescription. A Dry Eye Disease consultation looks more closely at symptoms and findings related to tear film stability, eyelid health, and the eye surface to help identify what may be contributing to discomfort.",
   },
   {
     question: "Where is the office located?",
     answer:
-      "The office is at 85 Old Eagle School Rd, Suite 203, Wayne, PA 19087. Please contact the office for parking information.",
+      "Dr. Cho's can see patients at many locations in Pennsylvania including Wayne, King of Prussia, and Pottstown. Please contact the office for more information.",
   },
 ];
 

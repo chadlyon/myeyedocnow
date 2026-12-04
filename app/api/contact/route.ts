@@ -54,7 +54,7 @@ export async function POST(request: Request) {
   }
 
   const message = [
-    "A new dry eye care inquiry was submitted.",
+    "A new Dry Eye Disease care inquiry was submitted.",
     "",
     `Name: ${name}`,
     `Email: ${email}`,
@@ -76,7 +76,7 @@ export async function POST(request: Request) {
         from: sender,
         to: [recipient],
         reply_to: email,
-        subject: "New dry eye care inquiry",
+        subject: "New Dry Eye Disease care inquiry",
         text: message,
       }),
     });

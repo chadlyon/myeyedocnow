@@ -2,10 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const siteUrl = "https://myeyedocnow.com";
-const socialImageUrl = `${siteUrl}/og-preview.png`;
-const pageTitle = "Dr. Dianna Cho, OD | Dry Eye Specialist in Wayne, PA";
+const socialPreviewOrigin = new URL(
+  process.env.SOCIAL_PREVIEW_ORIGIN ?? siteUrl,
+).origin;
+const socialImageUrl = `${socialPreviewOrigin}/og-preview.png`;
+const pageTitle =
+  "Dr. Dianna Cho, OD | Dry Eye Disease Specialist in Wayne, PA";
 const pageDescription =
-  "Personalized dry eye diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.";
+  "Personalized Dry Eye Disease diagnosis, treatment, and ocular surface care with Dr. Dianna Cho, OD. Serving Wayne, Radnor, and the Philadelphia Main Line.";
 
 const practiceStructuredData = {
   "@context": "https://schema.org",
@@ -32,11 +36,10 @@ const practiceStructuredData = {
       },
       image: { "@id": `${siteUrl}/#primaryimage` },
       medicalSpecialty: "Optometry",
-      knowsAbout: ["Dry eye", "Ocular surface disease"],
+      knowsAbout: ["Dry Eye Disease", "Ocular surface disease"],
       telephone: "+14044353452",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "85 Old Eagle School Rd Ste 203",
         addressLocality: "Wayne",
         addressRegion: "PA",
         postalCode: "19087",
@@ -78,7 +81,7 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     type: "website",
-    url: siteUrl,
+    url: socialPreviewOrigin,
     siteName: "The Dry Eye Doctor",
     images: [
       {

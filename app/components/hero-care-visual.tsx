@@ -26,7 +26,11 @@ export default function HeroCareVisual() {
           <span className="hero-visual-chip-dot" />
           <span>
             <small>Look for the why</small>
-            <strong>Tear film &amp; eyelid health</strong>
+            <strong>
+              Tear film &amp; eyelid
+              <br />
+              health
+            </strong>
           </span>
         </div>
         <div className="hero-visual-chip hero-visual-chip-bottom">
@@ -38,7 +42,7 @@ export default function HeroCareVisual() {
         </div>
       </div>
       <figcaption className="hero-visual-caption">
-        <span>Dry eye evaluation and care</span>
+        <span>Dry Eye Disease evaluation and care</span>
         <strong>Thoughtful treatment, focused on lasting comfort.</strong>
       </figcaption>
     </figure>

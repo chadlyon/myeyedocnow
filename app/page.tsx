@@ -51,7 +51,8 @@ export default function Home() {
           <a href="#stories">Patient stories</a>
         </nav>
         <a className="header-cta" href="#contact">
-          Request a Dry Eye Consultation <span aria-hidden="true">↗</span>
+          Request a Dry Eye Disease Consultation{" "}
+          <span aria-hidden="true">↗</span>
         </a>
       </header>
 
@@ -60,7 +61,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">
               <span className="eyebrow-dot" />
-              Dry eye care, made personal
+              Dry Eye Disease care, made personal
             </p>
             <h1>
               Feel like
@@ -68,13 +69,13 @@ export default function Home() {
               <em>yourself</em> again.
             </h1>
             <p className="hero-description">
-              Dry, irritated eyes can make the little things feel like a lot.
-              Get thoughtful, personalized care with Dr. Dianna Cho, right here
-              in the Wayne area.
+              Dry Eye Disease can make the little things feel like a lot. Get
+              thoughtful, personalized care with Dr. Dianna Cho, right here in
+              the Wayne area.
             </p>
             <div className="hero-actions">
               <a className="button button-dark" href="#contact">
-                Request a Dry Eye Consultation{" "}
+                Request a Dry Eye Disease Consultation{" "}
                 <span aria-hidden="true">↗</span>
               </a>
               <a className="text-link" href="#approach">
@@ -119,8 +120,10 @@ export default function Home() {
               <em>A little more understood.</em>
             </h2>
             <p className="section-lede">
-              Dry eye has more than one cause, and no two people experience it
-              quite the same way. Your care should reflect that.
+              Dry Eye Disease is a multifactorial, symptomatic disease involving
+              an imbalance in the tear film and/or eye surface. Tear
+              instability, surface changes, and altered eye sensation can all
+              play a role, so care should reflect the person.
             </p>
           </div>
           <div className="approach-grid">
@@ -142,8 +145,8 @@ export default function Home() {
               </span>
               <h3>We look for the why</h3>
               <p>
-                Dr. Cho draws on her experience with dry eye and ocular surface
-                disease to understand your eyes and your unique needs.
+                Dr. Cho draws on her experience with Dry Eye Disease and ocular
+                surface health to understand your eyes and your unique needs.
               </p>
             </article>
             <article className="approach-card">
@@ -174,16 +177,16 @@ export default function Home() {
                 <em>Let&apos;s listen.</em>
               </h2>
               <p className="section-lede">
-                Dry eye can show up in more ways than you might expect. Dr. Cho
-                takes time to understand what you&apos;re feeling and look for
-                what may be causing it.
+                Dry Eye Disease can feel different from person to person. Dr.
+                Cho takes time to understand your symptoms and look for the
+                factors contributing to them.
               </p>
             </div>
 
             <div className="symptoms-grid">
               <article className="symptoms-card">
                 <p className="eyebrow">Does any of this feel familiar?</p>
-                <h3>Is dry eye holding you back?</h3>
+                <h3>Could Dry Eye Disease be holding you back?</h3>
                 <ul className="symptom-list">
                   <li>Burning or stinging sensations</li>
                   <li>A gritty or sandy feeling</li>
@@ -193,8 +196,8 @@ export default function Home() {
                   <li>Contact lens discomfort</li>
                 </ul>
                 <p className="symptoms-note">
-                  Dry eye doesn&apos;t look the same for everyone. Even watery
-                  eyes can be a sign of irritation or dryness.
+                  Dry Eye Disease doesn&apos;t feel the same for everyone.
+                  Excess tearing can also happen when the eye is irritated.
                 </p>
               </article>
 
@@ -202,32 +205,41 @@ export default function Home() {
                 <p className="eyebrow">Personalized care starts with answers</p>
                 <h3>Targeted diagnostics &amp; treatments</h3>
                 <p className="symptoms-card-intro">
-                  The right next step depends on the root cause. Dr. Cho may
-                  recommend a closer look at your tear film, oil glands, and
-                  ocular surface before discussing options that fit your needs.
+                  Dry Eye Disease can have several contributing factors, so
+                  symptoms are only part of the picture. Dr. Cho may assess your
+                  tear film, eyelid glands, and eye surface to help guide care
+                  that fits your needs.
                 </p>
                 <div className="care-options">
                   <div>
                     <h4>What we may evaluate</h4>
                     <ul>
-                      <li>Tear film and tear quality</li>
-                      <li>Meibomian gland imaging (the eyelid oil glands)</li>
-                      <li>Ocular surface and eyelid health</li>
+                      <li>Tear film stability and quality</li>
+                      <li>
+                        Meibomian (oil) gland assessment and imaging
+                      </li>
+                      <li>Ocular surface health, including staining</li>
                     </ul>
                   </div>
                   <div>
                     <h4>Options may include</h4>
                     <ul>
-                      <li>Prescription therapies</li>
-                      <li>Punctal plugs to help retain natural tears</li>
-                      <li>Thermal treatment and expression of oil glands</li>
+                      <li>Tear-replenishing care and lid hygiene</li>
+                      <li>
+                        Warm compresses and tear-conserving options, such as
+                        punctal plugs
+                      </li>
+                      <li>Prescription therapies when appropriate</li>
+                      <li>
+                        In-office eyelid gland warming and expression
+                      </li>
                       <li>Scleral lenses for selected patients</li>
                     </ul>
                   </div>
                 </div>
                 <p className="treatment-disclaimer">
-                  Recommendations are personalized after an eye care
-                  evaluation; not every option is right for every person.
+                  The plan depends on your symptoms and exam findings. Not
+                  every option is right for every person.
                 </p>
               </article>
             </div>
@@ -246,10 +258,11 @@ export default function Home() {
               </h2>
               <p>
                 Dr. Dianna Cho is National Board Certified in Optometry, with a
-                special interest in dry eye and ocular surface disease. She
-                brings extensive experience co-managing refractive surgery and
-                caring for patients with corneal disease and glaucoma, along
-                with a belief that great care begins with a real conversation.
+                special interest in Dry Eye Disease and ocular surface health.
+                She brings extensive experience co-managing refractive surgery
+                and caring for patients with corneal disease and glaucoma,
+                along with a belief that great care begins with a real
+                conversation.
               </p>
               <p>
                 A graduate of Emory University and the Pennsylvania College of
@@ -332,8 +345,6 @@ export default function Home() {
                 (404) 435-3452
               </a>
               <address className="contact-address">
-                85 Old Eagle School Rd Ste 203
-                <br />
                 Wayne, PA 19087
               </address>
               <p className="contact-area">
@@ -360,7 +371,7 @@ export default function Home() {
               height={56}
             />
           </a>
-          <p>Thoughtful dry eye care with Dr. Dianna Cho, OD.</p>
+          <p>Thoughtful Dry Eye Disease care with Dr. Dianna Cho, OD.</p>
           <address className="footer-contact">
             <a href="mailto:drcho@myeyedocnow.com">drcho@myeyedocnow.com</a>
             <a href="tel:+14044353452">(404) 435-3452</a>
